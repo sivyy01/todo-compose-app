@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ToDoList</string>
+    <string name="new_task">Новая задача</string>
+    <string name="add">Добавить</string>
+    <string name="cancel">Отмена</string>
+    <string name="undo">Отмена</string>
+    <string name="task_deleted">Задача удалена</string>
+</resources>
